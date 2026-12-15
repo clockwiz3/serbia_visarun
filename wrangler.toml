@@ -1,0 +1,12 @@
+name = "visarun-bot"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+# Проверка напоминаний каждый час (часы 10–22 по Белграду фильтруются в коде)
+[triggers]
+crons = ["0 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "visarun"
+database_id = "b97eeb5c-b440-4f66-95cb-09d92c225e2d"
